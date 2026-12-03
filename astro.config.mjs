@@ -1,8 +1,11 @@
 import { defineConfig, fontProviders } from "astro/config";
 import react from "@astrojs/react";
 
+import netlify from "@astrojs/netlify";
+
 export default defineConfig({
   integrations: [react()],
+
   image: {
     remotePatterns: [
       {
@@ -12,6 +15,7 @@ export default defineConfig({
       },
     ],
   },
+
   fonts: [
     {
       provider: fontProviders.fontsource(),
@@ -23,6 +27,7 @@ export default defineConfig({
       formats: ["woff2"],
     },
   ],
+
   vite: {
     optimizeDeps: {
       // Islands load dynamically. Prebundle both Drawably entry points before
@@ -30,4 +35,6 @@ export default defineConfig({
       include: ["drawably", "drawably/react"],
     },
   },
+
+  adapter: netlify(),
 });
