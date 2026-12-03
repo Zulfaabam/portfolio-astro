@@ -1,5 +1,6 @@
 import { useEffect, useRef, useState } from "react";
-import { roughLine, roughRoundedRect } from "drawably";
+import { roughRoundedRect } from "drawably";
+import SketchXIcon from "./SketchXIcon";
 import "../../styles/project-image-zoom.css";
 
 const closeButtonOutline = roughRoundedRect(3, 3, 38, 38, 8, {
@@ -7,11 +8,6 @@ const closeButtonOutline = roughRoundedRect(3, 3, 38, 38, 8, {
   roughness: 0.85,
   boil: 0.2,
 });
-const closeIcon = [
-  roughLine(6, 6, 18, 18, { seed: 42, roughness: 0.85, boil: 0.2 }),
-  roughLine(18, 6, 6, 18, { seed: 43, roughness: 0.85, boil: 0.2 }),
-].join(" ");
-
 export interface ZoomedProjectImage {
   src: string;
   alt: string;
@@ -109,20 +105,9 @@ export default function ProjectImageZoom({ image, onDismiss }: Props) {
         >
           <path d={closeButtonOutline} />
         </svg>
-        <svg
+        <SketchXIcon
           className="project-image-zoom-close-icon"
-          width="20"
-          height="20"
-          viewBox="0 0 24 24"
-          fill="none"
-          stroke="currentColor"
-          strokeWidth="2"
-          strokeLinecap="round"
-          aria-hidden="true"
-          focusable="false"
-        >
-          <path d={closeIcon} />
-        </svg>
+        />
       </button>
       <button
         type="button"

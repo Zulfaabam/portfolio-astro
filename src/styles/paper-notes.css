@@ -189,9 +189,13 @@ body.custom-note-scroll-locked {
   border: 0;
   background: transparent;
   color: var(--color-text-primary);
-  font: inherit;
-  font-size: 1.75rem;
+  display: grid;
+  padding: 0;
+  place-items: center;
   cursor: pointer;
+}
+.custom-note-close-icon {
+  display: block;
 }
 .custom-note-nav {
   z-index: 5;
@@ -221,8 +225,6 @@ body.custom-note-scroll-locked {
   gap: 0.75rem;
 }
 .custom-note-nav-icon {
-  width: 1.5rem;
-  height: 1.5rem;
   overflow: visible;
 }
 .custom-note-nav:disabled {
@@ -286,12 +288,16 @@ body.custom-note-scroll-locked {
   }
 }
 @media (max-width: 760px) {
+  .custom-note-nav {
+    width: 36px;
+    height: 36px;
+  }
   .custom-note-content {
     padding: 3.5rem 1.25rem 2rem;
   }
   .custom-note-close {
-    inset-block-start: 1rem;
-    inset-inline-end: 1rem;
+    inset-block-start: 2.25rem;
+    inset-inline-end: 0.5rem;
   }
   .custom-note-footer {
     gap: 0.75rem;

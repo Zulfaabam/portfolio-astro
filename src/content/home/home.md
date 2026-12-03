@@ -1,7 +1,7 @@
 ---
 intro: "I was born and live in Semarang, Indonesia. Previously a Software Engineer Intern @ Formulatrix.\n
 \n
-In the last 3 years or so, I mostly work as a Frontend Developer building production-grade web applications using React, Next.js, and TypeScript. Now exploring the Full-stack path after my internship with the amazing Rock Imager® Team @ Formulatrix Indonesia. I am always seeking new opportunities, try to learn new things, and I am still in a joy to code & read the code."
+Started my developer career as a Frontend Developer at Bukit Vista for 2 years, working mostly with the internal apps. Then moved to Eksad for 1 year, placed at JBA Indonesia as a Frontend Developer to build the JBA Indonesia electronic auction platform. Now exploring the Full-stack path after my internship with the Rock Imager® Team at Formulatrix Indonesia."
 
 miniJourneys:
   - id: 1

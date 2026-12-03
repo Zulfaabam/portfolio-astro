@@ -2,6 +2,7 @@ import { useMemo, type Ref } from "react";
 import { roughRoundedRect, scribbleFill } from "drawably";
 import { DrawablyButton } from "drawably/react";
 import SketchArrow from "../ui/SketchArrow";
+import SketchXIcon from "./SketchXIcon";
 
 interface Props {
   id: string;
@@ -87,7 +88,7 @@ export default function PaperNotePage({
           data-custom-note-close=""
           onClick={onClose}
         >
-          ×
+          <SketchXIcon className="custom-note-close-icon" size={28} />
         </button>
         <div
           className="custom-note-body"
@@ -121,7 +122,7 @@ export default function PaperNotePage({
                   <SketchArrow
                     className="custom-note-nav-icon"
                     direction={direction === -1 ? "left" : "right"}
-                    size="1.5rem"
+                    size="1rem"
                     seed={seed}
                   />
                 </DrawablyButton>
