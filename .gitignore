@@ -28,3 +28,5 @@ pnpm-debug.log*
 .pnpm-store/
 
 plans/
+
+.netlify/
