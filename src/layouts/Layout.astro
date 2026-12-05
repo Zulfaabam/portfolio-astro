@@ -9,9 +9,12 @@ interface Props {
 }
 
 const {
-  title = "Abams",
-  description = "Abam’s portfolio, projects, and notes on work and learning.",
+  title = "Abams | Software Engineer",
+  description = "Abam's portfolio, projects, and writings on work and learning.",
 } = Astro.props;
+
+const socialImage =
+  "https://res.cloudinary.com/dx34xih1p/image/upload/v1796444197/abams-folio-og-image_gk2bpg.png";
 ---
 
 <!doctype html>
@@ -21,13 +24,20 @@ const {
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
     <link rel="icon" href="/favicon.svg" />
+    <link rel="canonical" href="https://abams-folio.netlify.app/" />
     <meta name="generator" content={Astro.generator} />
     <meta name="description" content={description} />
-    <meta
-      name="og:image"
-      content="https://res.cloudinary.com/dx34xih1p/image/upload/v1796444197/abams-folio-og-image_gk2bpg.png"
-    />
+    <meta name="og:image" content={socialImage} />
     <meta name="og:title" content="Abam's Portfolio Website" />
+    <meta
+      name="og:description"
+      content="Abam's portfolio, projects, and writings on work and learning."
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:site" content="@zabamz1" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:image" content={socialImage} />
+    <meta name="twitter:description" content={description} />
     <title>{title}</title>
     <slot name="head" />
     <ClientRouter />
