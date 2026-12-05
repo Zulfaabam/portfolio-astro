@@ -37,4 +37,6 @@ export default defineConfig({
   },
 
   adapter: netlify(),
+
+  site: "https://abams-folio.netlify.app/",
 });
